@@ -1,7 +1,7 @@
 import ollama
 from langchain_community.tools import DuckDuckGoSearchResults
 
-llm = "qwen2.5"
+llm = "qwen2.5:3b"
 
 stream = ollama.generate(model=llm, prompt="""what time is it?""", stream=True)
 for chunk in stream:
